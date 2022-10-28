@@ -16,3 +16,4 @@ A typical Weapons folder should look like this:
 
 
 After ensuring this is the case you can just launch NAWA, select the weapon, edit the config, save it and deploy it!
+The weapons can then be bought at the shop in the resistance camp!
