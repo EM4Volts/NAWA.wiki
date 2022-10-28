@@ -1,0 +1,1 @@
+Currently the "Stories" tab ingame cannot be opened and uppon opening softlocks, do not use that button.
