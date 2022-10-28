@@ -58,4 +58,4 @@ Launch NAWA once using `NAWA_Launcher.py`, use the bottom left buttons to select
 
 Next up follow the instructions on how to use NAWA properly to add weapons:
 
-[Adding a Weapon](https://github.com/EM4Volts/NAWA_docs/wiki/Adding-a-Weapon)
+[Adding a Weapon](https://github.com/EM4Volts/NAWA/wiki/Adding-a-Weapon)
