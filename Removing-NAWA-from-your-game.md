@@ -1,0 +1,2 @@
+NAWA has a neat little built in button that removes all the weapons you installed from your game automatically.
+Make sure that if you are using a mod that requires the core or ui files that you provided to put them back in.
