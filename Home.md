@@ -2,7 +2,7 @@
 
 Please follow the next couple steps to setup NAWA and make be able to use it.
 
-[https://github.com/EM4Volts/NAWA/wiki/Issues](Currently known Issues, please read)
+[Currently known issues please read](https://github.com/EM4Volts/NAWA/wiki/Issues)
 
 # Ensure you have a working installation of [Python 3.10+](https://www.python.org/downloads/) 
 
