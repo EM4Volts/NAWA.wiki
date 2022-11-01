@@ -12,11 +12,7 @@ NAWA relies on a couple of files from the base game, thoose are:
 `core/coregm.dat`
 `ui/ui_core_use.dat`
 
-These files can be obtained in two ways.
-
-## Recommended way: Unpacking them from your game CPK's
-
-_not using this way may result in some voicelines not working ingame_
+How to obtain these files:
 
 Download the following tool from its GitHub release page
 [CriPakGui](https://github.com/wmltogether/CriPakTools/releases/)
@@ -41,15 +37,6 @@ You can now safely delete the extracted CPK folder
 
 
 ***
-
-
-## Not so recommended way: Downloading them from somewhere
-
-I have prepared a page on NexusMods with the files. 
-
-[NexusMods](https://www.nexusmods.com/nierautomata/mods/351)
-
-There is the possibility that you may have a different game version and thus these files are not working, thats why i recommend the method above.
 
 
 ### IF YOU USE ANY MODS THAT INCLUDE ANY OF THESE 3 FILES PUT THAT MODS FILE INTO THE `dat_files` FOLDER 
