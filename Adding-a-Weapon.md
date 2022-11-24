@@ -5,6 +5,7 @@ Just follow These simple steps:
 1. For each weapon you want to add make a Subfolder with the weapons name in your mods folder
 2. Inside this folder make another folder called `wp` and put the weapons `.dat` and `.dtt` inside, make sure only the single weapons files are there, not multiple `.dat/.dtt` files.
 3. If your weapon comes with "misctex" files make another folder called `misctex` in the weapons Folder and put thoose in here, again, only 1 of each type `.dat/.dtt`
+4. If your weapon comes with "effect" files(.eff) or you want to add effects to it make another folder called "effect" in the weapons folder and put the .eff in there.
 
 A typical Weapons folder should look like this:
 
