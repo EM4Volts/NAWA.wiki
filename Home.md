@@ -2,9 +2,7 @@
 
 Please follow the next couple steps to setup NAWA and make be able to use it.
 
-[Currently known issues please read](https://github.com/EM4Volts/NAWA/wiki/Issues)
-
-# Ensure you have a working installation of [Python 3.10+](https://www.python.org/downloads/) 
+[Currently known issues please read](https://github.com/EM4Volts/NAWA/wiki/Issues) 
 
 NAWA relies on a couple of files from the base game, thoose are:
 
@@ -43,7 +41,7 @@ You can now safely delete the extracted CPK folder
 
 ***
 
-Launch NAWA once using `NAWA_Launcher.py`, use the bottom left buttons to select a folder where you will store your weapon mods aswell as selecting your games `data` folder
+Launch NAWA once using `NAWA_Launcher.py`, use the bottom left buttons to select a folder where you will store your weapon mods aswell as selecting your games `data` folder, please also select a save file from your "documents/my games/nierautomata" folder they are called "Slot_Data_X" where as X is a number, 0 is the first 1 the middle and 3 the last file in the menu
 
 Next up follow the instructions on how to use NAWA properly to add weapons:
 
